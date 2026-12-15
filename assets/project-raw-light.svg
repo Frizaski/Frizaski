@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 238" width="1200" height="238" role="img" aria-labelledby="raw-title raw-desc">
+  <title id="raw-title">Selected Project: RAW Selvedge Denim 3D Vortex</title>
+  <desc id="raw-desc">Scrollytelling 3D vortex web experience for Raw Selvedge Denim built during Cretivox Internship Experience II Batch 5 at rawcretivox.vercel.app.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Outer Card Frame -->
+  <rect x="1" y="1" width="1198" height="236" rx="14" fill="#F7F8FA" stroke="#D8DCE5" stroke-width="1.5" />
+
+  <!-- Right Visual Panel (Flipped Asymmetric Rhythm from Portfolio Card) -->
+  <path d="M 810 1 L 1185 1 C 1192.7 1 1199 7.3 1199 15 L 1199 223 C 1199 230.7 1192.7 237 1185 237 L 810 237 Z" fill="#FFFFFF" />
+  <line x1="810" y1="1" x2="810" y2="237" stroke="#D8DCE5" stroke-width="1" />
+
+  <!-- Left Column: Project Details -->
+  <text x="48" y="46" class="mono" font-size="12.5" fill="#1F4BFF">Selected Project</text>
+  <text x="762" y="46" class="mono" font-size="12.5" fill="#474E5E" text-anchor="end">Cretivox Internship Experience II Batch 5</text>
+
+  <text x="48" y="92" class="sans" font-size="31" font-weight="800" letter-spacing="-0.7" fill="#111318">RAW: Raw Selvedge Denim</text>
+
+  <text x="48" y="126" class="sans" font-size="15.5" fill="#474E5E">Scrollytelling 3D vortex web experience crafted for Raw Selvedge Denim,</text>
+  <text x="48" y="149" class="sans" font-size="15.5" fill="#474E5E">combining depth-driven scroll interaction with editorial brand storytelling.</text>
+
+  <!-- Structured Hairline Specs -->
+  <g transform="translate(48, 174)">
+    <rect x="0" y="0" width="76" height="30" rx="4" fill="#FFFFFF" stroke="#CFD5E1" stroke-width="1" />
+    <text x="38" y="19.5" class="mono" font-size="12" fill="#111318" text-anchor="middle">Next.js</text>
+
+    <rect x="86" y="0" width="90" height="30" rx="4" fill="#FFFFFF" stroke="#CFD5E1" stroke-width="1" />
+    <text x="131" y="19.5" class="mono" font-size="12" fill="#111318" text-anchor="middle">3D Vortex</text>
+
+    <rect x="186" y="0" width="124" height="30" rx="4" fill="#FFFFFF" stroke="#CFD5E1" stroke-width="1" />
+    <text x="248" y="19.5" class="mono" font-size="12" fill="#111318" text-anchor="middle">Scrollytelling</text>
+  </g>
+
+  <!-- Secondary Hierarchy Action Button (Crisp Outlined Cobalt) -->
+  <g transform="translate(594, 169)">
+    <rect x="0" y="0" width="168" height="40" rx="6" fill="#FFFFFF" stroke="#1F4BFF" stroke-width="1.5" />
+    <text x="84" y="25" class="sans" font-size="14" font-weight="600" fill="#1F4BFF" text-anchor="middle">Open RAW project</text>
+  </g>
+
+  <!-- Right Column: Stylized 3D Vortex Depth Schematic -->
+  <rect x="844" y="28" width="318" height="156" rx="8" fill="#F7F8FA" stroke="#C5CBD8" stroke-width="1.25" />
+  <line x1="844" y1="50" x2="1162" y2="50" stroke="#D8DCE5" stroke-width="1" />
+  <rect x="856" y="36" width="6" height="6" rx="1" fill="#1F4BFF" />
+  <text x="870" y="43" class="mono" font-size="10.5" fill="#474E5E">rawcretivox.vercel.app</text>
+
+  <!-- Nested 3D Vortex Perspective Ellipses -->
+  <g transform="translate(1003, 118)">
+    <ellipse cx="0" cy="0" rx="116" ry="44" transform="rotate(-10)" fill="none" stroke="#CBD1DE" stroke-width="1.25" />
+    <ellipse cx="4" cy="-2" rx="86" ry="33" transform="rotate(-14)" fill="none" stroke="#8FA5F2" stroke-width="1.5" />
+    <ellipse cx="8" cy="-4" rx="58" ry="22" transform="rotate(-18)" fill="#1F4BFF" fill-opacity="0.09" stroke="#1F4BFF" stroke-width="1.75" />
+    <ellipse cx="12" cy="-5" rx="30" ry="12" transform="rotate(-22)" fill="#1F4BFF" fill-opacity="0.18" stroke="#1F4BFF" stroke-width="1.75" />
+    <line x1="-112" y1="18" x2="112" y2="-18" stroke="#D8DCE5" stroke-width="1" stroke-dasharray="3 4" />
+    <rect x="10" y="-9" width="8" height="8" rx="1.5" fill="#111318" />
+  </g>
+
+  <text x="844" y="210" class="mono" font-size="11.5" fill="#474E5E">3d vortex / z-depth scroll</text>
+  <text x="1162" y="210" class="mono" font-size="11.5" fill="#1F4BFF" text-anchor="end">RAW</text>
+</svg>

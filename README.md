@@ -5,9 +5,9 @@
 </picture>
 
 <p>
-  <a href="https://portfoliofrizaski.vercel.app/"><strong>Visit Portfolio</strong></a>
+  <a href="https://frizaski.vercel.app/"><strong>Visit Portfolio</strong></a>
   &emsp;&emsp;
-  <a href="https://cretivox-frizaski.vercel.app/"><strong>Open Scrollytelling Demo</strong></a>
+  <a href="https://rawcretivox.vercel.app/"><strong>Open RAW Project</strong></a>
   &emsp;&emsp;
   <a href="https://linkedin.com/in/frizaskialfath"><strong>LinkedIn</strong></a>
   &emsp;&emsp;
@@ -24,21 +24,31 @@ My work sits between interface design and front-end engineering: prototyping lay
 
 <br />
 
-## Featured Work
+## Portfolio & Selected Project
 
-<a href="https://cretivox-frizaski.vercel.app/">
+<a href="https://frizaski.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/featured-light.svg" />
-    <img alt="Introduction Frizaski: interactive scrollytelling web experience built with Next.js, React, TypeScript, GSAP, and Tailwind CSS" src="./assets/featured-dark.svg" width="1200" height="270" />
+    <img alt="Frizaski Portfolio: interactive scrollytelling portfolio at frizaski.vercel.app built with Next.js, React, TypeScript, GSAP, and Tailwind CSS" src="./assets/featured-dark.svg" width="1200" height="270" />
   </picture>
 </a>
 
 <br />
 
-- **Introduction Frizaski** ([Live Demo](https://cretivox-frizaski.vercel.app/) / [Repository](https://github.com/Frizaski/CretivoxFrizaski)): Interactive scrollytelling web experience created for the Cretivox Front-End Endurance Test, featuring a liquid SVG cursor mask and scroll-triggered animations.
-- **Personal Portfolio** ([Live Site](https://portfoliofrizaski.vercel.app/)): Collection of front-end development work, UI/UX case studies, and interactive experiments.
-- **Public Repositories** ([Browse on GitHub](https://github.com/Frizaski?tab=repositories)): TypeScript web projects, interface explorations, and software engineering coursework.
+<a href="https://rawcretivox.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-raw-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-raw-light.svg" />
+    <img alt="RAW: Raw Selvedge Denim 3D vortex scrollytelling web experience built for Cretivox Internship Experience II Batch 5" src="./assets/project-raw-dark.svg" width="1200" height="238" />
+  </picture>
+</a>
+
+<br />
+
+- **Frizaski Portfolio** ([Live Site](https://frizaski.vercel.app/) / [Repository](https://github.com/Frizaski/CretivoxFrizaski)): Personal interactive scrollytelling portfolio built with Next.js, React, TypeScript, GSAP, and Tailwind CSS, featuring a liquid SVG cursor mask and scroll-triggered reveals.
+- **RAW: Raw Selvedge Denim** ([Live Site](https://rawcretivox.vercel.app/)): Scrollytelling 3D vortex web experience created during Cretivox Internship Experience II Batch 5.
+- **Public Repositories** ([Browse on GitHub](https://github.com/Frizaski?tab=repositories)): Additional TypeScript web projects, interface explorations, and software engineering coursework.
 
 <br />
 
