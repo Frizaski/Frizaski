@@ -1,131 +1,66 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Alfath, Front-End Developer Intern at Cretivox and UI/UX Designer in Indonesia" src="./assets/hero-dark.svg" width="1200" height="380" fetchpriority="high" />
+</picture>
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31,41&height=220&section=header&text=Hi%20there,%20I'm%20Alfath%20👋&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Header Banner" />
+<p>
+  <a href="https://portfoliofrizaski.vercel.app/"><strong>Visit Portfolio</strong></a>
+  &emsp;&emsp;
+  <a href="https://cretivox-frizaski.vercel.app/"><strong>Open Scrollytelling Demo</strong></a>
+  &emsp;&emsp;
+  <a href="https://linkedin.com/in/frizaskialfath"><strong>LinkedIn</strong></a>
+  &emsp;&emsp;
+  <a href="mailto:frizaskii@gmail.com"><strong>Email Me</strong></a>
+</p>
 
-  <!-- Animated Typing Subtitle -->
-  <a href="https://github.com/Frizaski">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C4CC&center=true&vCenter=true&width=600&lines=Front-End+Developer+Intern+%40+Cretivox;Software+Engineering+Student;UI%2FUX+Designer+%26+Creative+Coder;Building+meaningful+digital+experiences" alt="Typing SVG" />
-  </a>
+<br />
 
-  <p align="center">
-    <em>"Building meaningful digital experiences, one line of code at a time 🚀"</em>
-  </p>
+## About
 
-  <!-- Social & Contact Badges -->
-  <p align="center">
-    <a href="https://portfoliofrizaski.vercel.app/" target="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    &nbsp;
-    <a href="https://linkedin.com/in/frizaskialfath" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    &nbsp;
-    <a href="mailto:frizaskii@gmail.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+I am **Frizaski Alfath**, a Software Engineering student in Indonesia currently working as a **Front-End Developer Intern at Cretivox**.
 
-  <!-- Visitor & Follower Counter -->
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=Frizaski&label=Profile+Views&color=00c4cc&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/Frizaski?label=Followers&style=flat-square&color=24292e&logo=github&logoColor=white" alt="Followers" />
-  </p>
+My work sits between interface design and front-end engineering: prototyping layouts in **Figma**, structuring responsive component systems in **Next.js**, **TypeScript**, and **Tailwind CSS**, and building scroll-driven motion with **GSAP**. Outside the front-end layer, I also work with **Laravel** for full-stack web integration and use **Python** and **R Studio** for scripting and data coursework.
 
-</div>
+<br />
 
----
+## Featured Work
 
-### 💫 About Me
+<a href="https://cretivox-frizaski.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/featured-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/featured-light.svg" />
+    <img alt="Introduction Frizaski: interactive scrollytelling web experience built with Next.js, React, TypeScript, GSAP, and Tailwind CSS" src="./assets/featured-dark.svg" width="1200" height="270" />
+  </picture>
+</a>
 
-```javascript
-const frizaski = {
-  pronouns: "He/Him",
-  role: "Front-End Developer & UI/UX Enthusiast",
-  currentWork: "Front-End Developer Intern at Cretivox",
-  education: "Software Engineering Student",
-  passions: ["Interactive Web", "Design Systems", "Scrollytelling & GSAP"],
-  location: "Indonesia 🇮🇩"
-};
-```
+<br />
 
-- 🧑‍💻 Currently building dynamic web applications with **Next.js**, **TypeScript**, and **Tailwind CSS**.
-- 🎨 Blending aesthetics with code — crafting smooth animations using **GSAP** and prototyping in **Figma**.
-- 💼 Exploring modern front-end architectures and full-stack integration with **Laravel**.
-- 💬 Ask me about **UI/UX Design, React ecosystem, and Web Animations**.
+- **Introduction Frizaski** ([Live Demo](https://cretivox-frizaski.vercel.app/) / [Repository](https://github.com/Frizaski/CretivoxFrizaski)): Interactive scrollytelling web experience created for the Cretivox Front-End Endurance Test, featuring a liquid SVG cursor mask and scroll-triggered animations.
+- **Personal Portfolio** ([Live Site](https://portfoliofrizaski.vercel.app/)): Collection of front-end development work, UI/UX case studies, and interactive experiments.
+- **Public Repositories** ([Browse on GitHub](https://github.com/Frizaski?tab=repositories)): TypeScript web projects, interface explorations, and software engineering coursework.
 
----
+<br />
 
-### 🛠️ Tech Stack & Tools
+## Stack & Tooling
 
-<div align="center">
-  <!-- Interactive Skill Icons Showcase -->
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,laravel,figma,ai,canva,python,r&theme=dark" alt="Skill Icons" />
-  </a>
-</div>
+| Discipline | Tools |
+| :--- | :--- |
+| **Front-End** | `Next.js` `React` `TypeScript` `Tailwind CSS` |
+| **Motion & Interaction** | `GSAP` `Scroll Choreography` `SVG Animation` |
+| **UI/UX & Visual Design** | `Figma` `Adobe Illustrator` `Canva` |
+| **Back-End & Data** | `Laravel` `Python` `R Studio` |
 
-<br/>
+<br />
 
-<table>
-  <tr>
-    <td align="left" width="160"><strong>🌐 Front-End</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-      <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="160"><strong>⚙️ Back-End</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="160"><strong>🎨 UI/UX & Design</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-      <img src="https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Illustrator" />
-      <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
-    </td>
-  </tr>
-  <tr>
-    <td align="left" width="160"><strong>📊 Data & Scripting</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/R_Studio-276DC3?style=flat-square&logo=rstudio&logoColor=white" alt="R" />
-    </td>
-  </tr>
-</table>
+## Contact
 
----
+Open to discussions around front-end engineering, UI/UX systems, and interactive web motion. Reach out directly at [frizaskii@gmail.com](mailto:frizaskii@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/frizaskialfath).
 
-### 🚀 Highlighted Project
+<br />
 
-<table>
-  <tr>
-    <td>
-      <h3>✨ <a href="https://cretivox-frizaski.vercel.app/">Introduction Frizaski</a></h3>
-      <p>An interactive scrollytelling portfolio experience featuring smooth micro-animations, responsive design, and creative web interactions.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-black?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=white" alt="GSAP" />
-        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind" />
-      </p>
-      <p>
-        <a href="https://cretivox-frizaski.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-00C4CC?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
-        &nbsp;
-        <a href="https://portfoliofrizaski.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Main_Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Main Portfolio" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="" src="./assets/footer-dark.svg" width="1200" height="56" />
+</picture>
