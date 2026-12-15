@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 238" width="1200" height="238" role="img" aria-labelledby="raw-title raw-desc">
-  <title id="raw-title">Selected Project: RAW Selvedge Denim 3D Vortex</title>
-  <desc id="raw-desc">Scrollytelling 3D vortex web experience for Raw Selvedge Denim built during Cretivox Internship Experience II Batch 5 at rawcretivox.vercel.app.</desc>
+  <title id="raw-title">Selected Project: RAW Cretivox</title>
+  <desc id="raw-desc">Scrollytelling 3D vortex web experience built for RAW Cretivox during Cretivox Internship Experience II Batch 5 at rawcretivox.vercel.app.</desc>
   <defs>
     <style>
       .sans { font-family: 'Space Grotesk', 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
@@ -19,10 +19,10 @@
   <text x="48" y="46" class="mono" font-size="12.5" fill="#6B8FFF">Selected Project</text>
   <text x="762" y="46" class="mono" font-size="12.5" fill="#A8AFBE" text-anchor="end">Cretivox Internship Experience II Batch 5</text>
 
-  <text x="48" y="92" class="sans" font-size="31" font-weight="800" letter-spacing="-0.7" fill="#F3F4F6">RAW: Raw Selvedge Denim</text>
+  <text x="48" y="92" class="sans" font-size="31" font-weight="800" letter-spacing="-0.7" fill="#F3F4F6">RAW Cretivox</text>
 
-  <text x="48" y="126" class="sans" font-size="15.5" fill="#B6BDCB">Scrollytelling 3D vortex web experience crafted for Raw Selvedge Denim,</text>
-  <text x="48" y="149" class="sans" font-size="15.5" fill="#B6BDCB">combining depth-driven scroll interaction with editorial brand storytelling.</text>
+  <text x="48" y="126" class="sans" font-size="15.5" fill="#B6BDCB">Scrollytelling 3D vortex web experience crafted for RAW Cretivox,</text>
+  <text x="48" y="149" class="sans" font-size="15.5" fill="#B6BDCB">combining depth-driven scroll interaction with editorial storytelling.</text>
 
   <!-- Structured Hairline Specs -->
   <g transform="translate(48, 174)">
@@ -37,9 +37,9 @@
   </g>
 
   <!-- Secondary Hierarchy Action Button (Crisp Outlined Cobalt) -->
-  <g transform="translate(594, 169)">
-    <rect x="0" y="0" width="168" height="40" rx="6" fill="#171B27" stroke="#5B82FF" stroke-width="1.5" />
-    <text x="84" y="25" class="sans" font-size="14" font-weight="600" fill="#DCE5FF" text-anchor="middle">Open RAW project</text>
+  <g transform="translate(582, 169)">
+    <rect x="0" y="0" width="180" height="40" rx="6" fill="#171B27" stroke="#5B82FF" stroke-width="1.5" />
+    <text x="90" y="25" class="sans" font-size="14" font-weight="600" fill="#DCE5FF" text-anchor="middle">Open RAW Cretivox</text>
   </g>
 
   <!-- Right Column: Stylized 3D Vortex Depth Schematic -->
