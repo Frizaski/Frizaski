@@ -129,37 +129,3 @@ const frizaski = {
     </td>
   </tr>
 </table>
-
----
-
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Frizaski&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak Stats" width="85%" />
-</div>
-
-<br/>
-
-<!-- Most Used Languages -->
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Frizaski&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Stats" width="49%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Frizaski&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" width="49%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Frizaski&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" width="75%" />
-</div>
-
-<br/>
-
-<!-- GitHub Contribution Heatmap / Lampu Hijau Commit -->
-<div align="center">
-  <a href="https://github.com/Frizaski">
-    <img src="https://ghchart.rshah.org/39d353/Frizaski" alt="Frizaski's GitHub Contributions" width="100%" />
-  </a>
-</div>
-
-<br/>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31,41&height=100&section=footer" width="100%" alt="Footer Banner" />
-</div>
