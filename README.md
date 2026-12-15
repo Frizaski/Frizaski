@@ -11,6 +11,8 @@
   &emsp;&emsp;
   <a href="https://linkedin.com/in/frizaskialfath"><strong>LinkedIn</strong></a>
   &emsp;&emsp;
+  <a href="https://www.instagram.com/frizaskii/"><strong>Instagram</strong></a>
+  &emsp;&emsp;
   <a href="mailto:frizaskii@gmail.com"><strong>Email Me</strong></a>
 </p>
 
@@ -65,7 +67,7 @@ My work sits between interface design and front-end engineering: prototyping lay
 
 ## Contact
 
-Open to discussions around front-end engineering, UI/UX systems, and interactive web motion. Reach out directly at [frizaskii@gmail.com](mailto:frizaskii@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/frizaskialfath).
+Open to discussions around front-end engineering, UI/UX systems, and interactive web motion. Reach out directly at [frizaskii@gmail.com](mailto:frizaskii@gmail.com), or connect on [LinkedIn](https://linkedin.com/in/frizaskialfath) and [Instagram](https://www.instagram.com/frizaskii/).
 
 <br />
 
